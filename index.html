@@ -78,6 +78,13 @@
   @media(max-height:760px) and (min-width:701px){.boundary-slide,.evidence-slide,.method-slide{gap:13px}.campaign-branch h3,.method-step h3{font-size:21px}.entry-line,.decision-row,.method-step p{font-size:16px}.source-excerpt p{font-size:18px}.method-step .example{font-size:13px}.method-slide .current-result strong{font-size:55px}}
   @media(max-width:900px){.campaign-map,.evidence-example{grid-template-columns:1fr}.campaign-map{gap:22px}.method-chain{gap:18px}.method-step h3{font-size:20px}.method-step p{font-size:16px}}
   @media(max-width:700px){.boundary-slide,.evidence-slide,.method-slide{justify-content:flex-start}.campaign-map,.method-chain{grid-template-columns:1fr}.message-root{font-size:16px}.campaign-branch{padding-left:15px}.campaign-branch h3{font-size:21px}.entry-line{font-size:16px}.entry-line span{font-size:14px}.source-excerpt p{font-size:17px}.decision-row{font-size:16px;grid-template-columns:90px 1fr}.boundary-foot,.evidence-foot{font-size:17px}.method-step p{font-size:16px}.method-slide .current-result p{font-size:16px}}
+  .cycle-slide .cycle-node{min-height:122px}.cycle-slide .cycle-node h3{font-size:27px}.cycle-slide .cycle-node p{max-width:370px}.cycle-slide .cycle-output{background:none;border-left:0;border-top:2px solid var(--green);padding:14px 0 0}
+  .answer-header{display:flex;align-items:baseline;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:13px;font-size:17px;color:var(--muted)}.answer-header strong{font-size:42px;line-height:1;color:var(--red)}.answer-header span:nth-of-type(2){margin-left:auto;font-size:27px}.answer-header span:last-child{color:var(--green);font-weight:700}
+  .answer-list{display:grid;grid-template-columns:1fr}.answer-row{display:grid;grid-template-columns:62px minmax(0,1.1fr) minmax(0,1fr) minmax(0,.8fr);gap:22px;align-items:center;border-bottom:1px solid var(--line);padding:23px 10px 23px 0}.answer-row .answer-index{font:700 19px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--red)}.answer-row h3{margin:0;font-size:23px}.answer-row small{display:block;color:var(--muted);font-size:13px;font-weight:400;margin-top:2px}.answer-row p{font-size:18px}.answer-row time{font-size:18px;color:var(--green);font-weight:700;white-space:nowrap}.answer-list-head{display:grid;grid-template-columns:62px minmax(0,1.1fr) minmax(0,1fr) minmax(0,.8fr);gap:22px;padding:13px 10px 0 0;font-size:13px;color:var(--muted)}
+  .mistake-list{border-top:3px solid var(--ink)}.mistake-row{display:grid;grid-template-columns:52px minmax(0,.9fr) minmax(0,1.2fr);gap:20px;align-items:center;border-bottom:1px solid var(--line);padding:20px 0}.mistake-row .mistake-index{font:700 19px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--red)}.mistake-row h3{margin:0;font-size:24px}.mistake-row p{font-size:18px;color:#4e5853;line-height:1.55}.mistake-row p strong{color:var(--red)}.mistake-foot{font-size:20px;border-left:3px solid var(--green);padding-left:18px}
+  .fix-list{border-top:3px solid var(--ink)}.fix-row{display:grid;grid-template-columns:52px minmax(0,.8fr) minmax(0,1.35fr);gap:20px;align-items:start;border-bottom:1px solid var(--line);padding:18px 0}.fix-row .fix-index{font:700 19px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--green)}.fix-row h3{font-size:23px;margin:0}.fix-row p{font-size:18px;line-height:1.55}.fix-row em{font-style:normal;color:var(--blue);font-weight:650}.method-slide .current-result{margin-top:3px;gap:20px}.method-slide .current-result strong{font-size:58px}.method-slide .current-result p{font-size:17px}
+  @media(max-height:760px) and (min-width:701px){.answer-row{padding:15px 0}.mistake-row,.fix-row{padding:13px 0}.mistake-row h3,.fix-row h3{font-size:21px}.mistake-row p,.fix-row p,.answer-row p,.answer-row time{font-size:16px}.cycle-slide .cycle-node{min-height:106px}.cycle-slide .cycle-node h3{font-size:22px}}
+  @media(max-width:700px){.answer-header{font-size:14px;gap:9px}.answer-header strong{font-size:32px}.answer-list-head{display:none}.answer-row{grid-template-columns:32px minmax(0,1fr);gap:2px 12px;padding:15px 0}.answer-row .answer-index{grid-row:1 / span 3;font-size:15px}.answer-row h3{font-size:20px}.answer-row p{grid-column:2;font-size:16px}.answer-row time{grid-column:2;font-size:16px}.mistake-row,.fix-row{grid-template-columns:32px minmax(0,1fr);gap:2px 12px;padding:16px 0}.mistake-row .mistake-index,.fix-row .fix-index{grid-row:1 / span 2;font-size:15px}.mistake-row h3,.fix-row h3{font-size:20px}.mistake-row p,.fix-row p{grid-column:2;font-size:16px}.mistake-foot{font-size:17px}.method-slide .current-result strong{font-size:49px}.method-slide .current-result p{font-size:15px}.cycle-slide .cycle-node{min-height:0}.cycle-slide .cycle-node h3{font-size:21px}}
 </style>
 </head>
 <body>
@@ -123,17 +130,17 @@
       </div>
       <p class="demo-summary"><a href="https://datasuite.shopee.io/studio?project_code=cncbbi_general&amp;asset_id=11954090" target="_blank" rel="noopener">查看 Studio 源码与输出 <span aria-hidden="true">↗</span></a></p>
     </section>
-<section class="slide cycle-slide" data-title="从输出到复核的调优循环" aria-labelledby="title-2">
-      <div class="eyebrow">Parsing Agent · Tuning Cycle</div><h2 id="title-2">表能生成，接下来要让 MD 少改</h2>
-      <p class="deck-lead">v1 验证了“能抽取”，但单靠模型读文本，无法保证每一行都可用。我们把业务复核做成持续调优的一环。</p>
-      <div class="cycle-map" aria-label="P0 样本、Agent 解析、MD 核对、规则回灌的循环">
-        <div class="cycle-node" data-step="1"><span class="step">01 / INPUT</span><h3>挑关键通知</h3><p>先看最高优先级活动，保留原文和入口。</p></div>
-        <div class="cycle-node" data-step="2"><span class="step">02 / PARSE</span><h3>产出待确认的行</h3><p>每个提报动作有自己的链接、字段和截止时间。</p></div>
-        <div class="cycle-node" data-step="3"><span class="step">03 / REVIEW</span><h3>MD 标出错位</h3><p>具体指出漏了哪条、哪列没有依据。</p></div>
-        <div class="cycle-node" data-step="4"><span class="step">04 / TUNE</span><h3>把判断写回规则</h3><p>更新 Prompt 与业务知识，再用样本检验。</p></div>
+<section class="slide cycle-slide" data-title="从 MD 的修改中找到问题" aria-labelledby="title-2">
+      <div class="eyebrow">v1 跑通之后</div><h2 id="title-2">能生成表，不等于 MD 能直接用</h2>
+      <p class="deck-lead">我们从 MD 实际要改的地方出发，让同一条通知反复走完这个循环。</p>
+      <div class="cycle-map" aria-label="挑选通知、Agent 整理、MD 指错、修改规则后复测的循环">
+        <div class="cycle-node" data-step="1"><span class="step">01</span><h3>挑一条难处理的通知</h3><p>先从重要活动的真实原文入手。</p></div>
+        <div class="cycle-node" data-step="2"><span class="step">02</span><h3>Agent 整理成表</h3><p>让问题出现在具体的行和字段里。</p></div>
+        <div class="cycle-node" data-step="3"><span class="step">03</span><h3>MD 指出哪里要改</h3><p>是漏了提报，还是填错了时间？</p></div>
+        <div class="cycle-node" data-step="4"><span class="step">04</span><h3>我们改规则，再测</h3><p>用原消息检查改动有没有生效。</p></div>
         <span class="cycle-arrow top" aria-hidden="true">→</span><span class="cycle-arrow right" aria-hidden="true">↓</span><span class="cycle-arrow bottom" aria-hidden="true">←</span><span class="cycle-arrow left" aria-hidden="true">↑</span>
       </div>
-      <p class="cycle-output"><strong>接下来用一条真实通知说明：</strong>“一行”到底是什么，为什么定义错了就会连带填错字段。</p>
+      <p class="cycle-output"><strong>接下来：</strong>看一条真实通知，我们究竟希望 Agent 整理出什么。</p>
     </section>
 <section class="slide message-slide" data-title="一条消息，整理出几条提报记录？" aria-labelledby="title-3">
       <div class="split">
@@ -173,51 +180,39 @@
         </article>
       </div>
     </section>
-<section class="slide boundary-slide" data-title="一条通知里的活动和提报入口" aria-labelledby="title-4">
-      <div class="eyebrow">7.18 消息 · 第一步：确定一行是什么</div>
-      <h2 id="title-4">一条通知，先拆成两个活动</h2>
-      <p class="deck-lead">活动是上层对象；MD 真正要确认的是活动下面每个独立提报入口。</p>
-      <div class="message-root">一条 SeaTalk 通知 · 7.18 Global Deals Day</div>
-      <div class="campaign-map">
-        <div class="campaign-branch"><h3>Deep Discount</h3><p>同一活动，两个 CMT 提报动作</p>
-          <div class="entry-line"><strong>产品提报</strong><span>17 July · 5 pm</span></div>
-          <div class="entry-line"><strong>反向提名最后上传</strong><span>18 July · 5 pm</span></div>
-        </div>
-        <div class="campaign-branch"><h3>Voucher Nomination</h3><p>另一个活动，线下表格入口</p>
-          <div class="entry-line"><strong>Wishlist / Self Nomination</strong><span>6 July · EOD</span></div>
-        </div>
+<section class="slide boundary-slide" data-title="这一条通知应该变成什么" aria-labelledby="title-4">
+      <div class="eyebrow">7.18 消息 · 正确的整理结果</div>
+      <h2 id="title-4">输入一条消息，MD 要核对三项提报</h2>
+      <p class="deck-lead">不是三条输入消息，也不是三个独立活动；每一项都有自己的动作、入口和截止时间。</p>
+      <div class="answer-header"><strong>1</strong><span>条 SeaTalk 原消息</span><span aria-hidden="true">→</span><strong>3</strong><span>项提报</span></div>
+      <div class="answer-list-head" aria-hidden="true"><span></span><span>属于哪个活动</span><span>要做什么 / 去哪里</span><span>什么时候截止</span></div>
+      <div class="answer-list">
+        <div class="answer-row"><span class="answer-index">01</span><h3>Deep Discount<small>同一个活动</small></h3><p>产品提报 · Seller Centre 链接</p><time>17 July · 5 pm</time></div>
+        <div class="answer-row"><span class="answer-index">02</span><h3>Deep Discount<small>同一个活动，另一个动作</small></h3><p>反向提名 · Reverse 链接</p><time>18 July · 5 pm</time></div>
+        <div class="answer-row"><span class="answer-index">03</span><h3>Voucher Nomination<small>另一活动</small></h3><p>优惠券提报 · Google Sheet</p><time>6 July · EOD</time></div>
       </div>
-      <p class="boundary-foot">按消息只出一行会<strong>漏提报</strong>；把每个参考链接都当入口，又会<strong>拆过头</strong>。这一层先定清楚，字段才有归属。</p>
     </section>
-<section class="slide evidence-slide" data-title="字段为什么会填错行" aria-labelledby="title-5">
-      <div class="eyebrow">7.18 消息 · 第二步：给字段找依据</div>
-      <h2 id="title-5">值抽对了，也可能填错行</h2>
-      <p class="deck-lead">以产品提报为例，平台、链接和截止时间要一起归到这个动作，不能从整条消息里各抓一个值拼起来。</p>
-      <div class="evidence-example">
-        <div class="source-excerpt"><h3>原文关键线索 · URL 节选</h3>
-          <p>Seller Centre campaign:<br><strong>7.18 Global Deals Day Price Teaser Product Nomination</strong></p>
-          <p><mark>Deadline: 17 July, 5 pm</mark></p>
-          <p><code>.../cmt-product/campaign/2048115012/session/10000000063480</code></p>
-        </div>
-        <div class="field-decision"><h3>这一行的判定</h3>
-          <div class="decision-row"><span>提报动作</span><strong>产品提报</strong></div>
-          <div class="decision-row"><span>平台</span><strong>CMT（由 URL / ID 确认）</strong></div>
-          <div class="decision-row"><span>截止</span><strong>17 July · 5 pm</strong></div>
-          <div class="decision-row"><span>入口</span><strong>当前 Session 对应的链接</strong></div>
-        </div>
+<section class="slide evidence-slide" data-title="v1 容易在哪里理解错" aria-labelledby="title-5">
+      <div class="eyebrow">回看 v1 的错例</div>
+      <h2 id="title-5">难点不是认字，而是认清关系</h2>
+      <p class="deck-lead">对照刚才的一条消息，三种误读会让一张看似完整的表仍然需要 MD 重改。</p>
+      <div class="mistake-list">
+        <div class="mistake-row"><span class="mistake-index">01</span><h3>拆错</h3><p>把整条通知压成一行，<strong>漏掉独立的提报动作</strong>；看到多个参考链接又可能拆过头。</p></div>
+        <div class="mistake-row"><span class="mistake-index">02</span><h3>填错</h3><p>日期都抽出来了，却把<strong>一个动作的截止时间填到另一个动作</strong>上。</p></div>
+        <div class="mistake-row"><span class="mistake-index">03</span><h3>认错</h3><p>把文案里的“Seller Centre”直接当平台，或把<strong>段落标题当活动名</strong>。</p></div>
       </div>
-      <p class="evidence-foot">“Seller Centre”只是文案叫法；反向提名的 18 July 和优惠券的 6 July，不能借到产品提报这一行。</p>
+      <p class="mistake-foot">所以我们要补的不是更多字段，而是<strong>拆分、归属、业务含义</strong>这三种判断。</p>
     </section>
-<section class="slide method-slide" data-title="把业务判断写进 Agent 的三层约束" aria-labelledby="title-6">
-      <div class="eyebrow">从错例到可复核的规则</div>
-      <h2 id="title-6">我们改变了 Agent 的判断顺序</h2>
-      <p class="deck-lead">先确定输出对象，再限定每个字段的证据，最后用业务知识解释内部词。三层约束分别解决不同的误读。</p>
-      <div class="method-chain">
-        <div class="method-step"><span class="step-label">01 / 行的边界</span><h3>以提报入口拆行</h3><p>先核对高优先级通知；用任务、活动、Session ID 和主提报链接识别独立动作。</p><p class="example">参考资料和 Tracker 保留为链接，不另造提报行。</p></div>
-        <div class="method-step"><span class="step-label">02 / 列的证据</span><h3>固定输出字段与优先级</h3><p>Prompt 规定字段来源、就近绑定和缺失处理。URL / ID 优先于笼统的平台叫法。</p><p class="example">DDL 跟随动作；EOD 归一化，活动期不当截止。</p></div>
-        <div class="method-step"><span class="step-label">03 / 业务语义</span><h3>接入术语表与知识库</h3><p>glossary 解释内部叫法；标准活动名、类型和优先级取自同一条匹配的知识库记录。</p><p class="example">知识库帮助分类，不替当前消息补造链接和日期。</p></div>
+<section class="slide method-slide" data-title="我们怎样把错例变成规则" aria-labelledby="title-6">
+      <div class="eyebrow">对应刚才的三种误读</div>
+      <h2 id="title-6">我们把 MD 的判断写给 Agent</h2>
+      <p class="deck-lead">不是一句“提取准确一点”，而是明确告诉它每一行怎么来、每一列凭什么填、内部词是什么意思。</p>
+      <div class="fix-list">
+        <div class="fix-row"><span class="fix-index">01</span><h3>先定“一行”</h3><p>从重要活动的真实消息入手，<em>按独立的提报动作和入口拆分</em>；参考链接不单独成行。</p></div>
+        <div class="fix-row"><span class="fix-index">02</span><h3>再定“填什么”</h3><p>在 Prompt 中固定输出字段和取值规则：<em>截止时间跟着对应动作</em>，平台先看链接和 ID，没有依据就不猜。</p></div>
+        <div class="fix-row"><span class="fix-index">03</span><h3>最后定“怎么理解”</h3><p>用 <em>business glossary</em> 解释内部叫法，用活动知识库对齐标准名称、类型与优先级。</p></div>
       </div>
-      <div class="current-result"><strong>96%</strong><p>当前按人工介入改动情况衡量，解析准确率稳定在这一水平。<br>MD 的确认继续用于检验和更新规则。</p></div>
+      <div class="current-result"><strong>96%</strong><p>目前按人工介入改动口径，解析质量稳定在这一水平。<br>MD 的确认仍持续用于复核。</p></div>
     </section>
 <section class="slide " data-title="消息没写出的信息，去系统里补" aria-labelledby="title-7">
       <div class="enrich-path"><div><h3>M1 · 解析 Agent</h3><p>提取原消息中的事实</p></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><div><h3>CMT / TS Tool</h3><p>查询系统里的活动信息</p></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><div class="final-step"><h3>M2 · 补齐 Agent</h3><p>补齐、归并，交给 MD 确认</p></div></div>
@@ -280,65 +275,65 @@
     narration[0].zh.push(['说出 v1 的问题', '有了表，错误才变得具体：原文里几项提报可能被合并成一行，某个截止时间也可能落到另一项提报上。我们下一步关心的，是让 MD 少做这样的修正。']);
     narration[0].en.push(['State the v1 limitation.', 'It proved that free-form notices could become reviewable rows, but one message did not always equal one row. Boundaries, names, platforms, and deadlines could still be wrong, so we worked backward from the outputs.']);
     Object.assign(narration[1], {
-      title: '从输出到复核的调优循环', chapter: 'Tuning cycle', time: '约 50 秒',
+      title: '从 MD 的修改中找到问题', chapter: 'Review and retest', time: '约 45 秒',
       source: 'v1 Python Demo、P0 样本与 MD 复核流程', url: null,
       zh: [
-        ['从结果转到质量', '上一页证明能生成表，但不是每一行都对。我们把 MD 的修改当成诊断信号，而不只看 Agent 能否输出 JSON。'],
-        ['顺时针讲循环', '先挑 P0 通知，Agent 生成待确认的行；MD 标出具体错位，我们再修改拆分规则、字段证据和业务知识，并用消息重新检验。'],
-        ['带出案例', '接下来用一条完整的通知走一遍。观众先读原文，再看同一条消息在表里应该如何拆。']
+        ['从结果转到质量', 'Python Demo 已经能把通知变成表，但 MD 还得改。于是我们不再只看能否生成结果，而是看 MD 到底改了哪里。'],
+        ['顺时针走一圈', '挑一条重要且难处理的原消息，让 Agent 整理；MD 标出漏了什么、填错了什么；我们改判断规则，再拿原消息复测。这就是当时的调优循环。'],
+        ['带出案例', '下面用一条完整的通知，让大家先自己判断它应该变成什么。']
       ],
       en: [
-        ['Shift from output to quality.', 'The previous slide shows that we could produce rows, but not all rows were correct. MD edits became the signal for diagnosing specific errors.'],
-        ['Walk clockwise.', 'We chose P0 notices, generated reviewable rows, asked MDs to mark misassigned details, then updated row rules, field evidence, and business knowledge before testing again.'],
-        ['Introduce the example.', 'Now we will follow one full message from the source text to the rows MD should review.']
+        ['Shift from output to quality.', 'The Python demo produced a table, but MDs still had to edit it. We began looking at what they changed, not just whether the agent produced output.'],
+        ['Walk clockwise.', 'We chose a difficult, important notice, ran the agent, asked MDs what was missing or misplaced, changed the rules, and tested the same notice again.'],
+        ['Introduce the example.', 'Let us read one complete notice and decide what its output should look like.']
       ]
     });
     narration[2].source = '分享者提供的 7.18 Global Deals Day 消息原文';
-    narration[2].zh[2][1] = '输入只有这一条消息。揭晓后先不讨论字段准确率，让大家看出它包含两个活动，而其中的 Deep Discount 又有两个独立的提报动作。下一页把这层关系画出来。';
-    narration[2].en[2][1] = 'This is one SeaTalk message, not three messages. It contains two campaigns and three nomination entries with different deadlines. We will now look at why detailed review exposed errors.';
+    narration[2].zh[2][1] = '输入只有这一条消息。揭晓后先不讨论准确率，让大家看出它包含两个活动，而其中的 Deep Discount 有两个不同的提报动作。下一页直接看 MD 要核对的三项结果。';
+    narration[2].en[2][1] = 'This is one SeaTalk message, not three messages. It contains two campaigns and three submission items. The next slide shows exactly what MDs need to review.';
     Object.assign(narration[3], {
-      title: '一条通知里的活动和提报入口', chapter: 'What a row represents', time: '约 50 秒',
+      title: '这一条通知应该变成什么', chapter: 'The expected output', time: '约 45 秒',
       source: '7.18 Global Deals Day 原消息与解析 Prompt 的原子行规则',
       url: null,
       zh: [
-        ['先读层级', '顶部是一条 SeaTalk 消息。下面是 Deep Discount 和 Voucher 两个活动。Deep Discount 的产品提报与反向提名各有一个 CMT 入口；Voucher 的 Wishlist 和 Self Nomination 在同一张线下表格里。'],
-        ['解释行的单位', 'MD 核对的是提报入口和动作，不是整条消息，也不是所有出现过的链接。按消息出一行会漏掉动作，按每个链接拆会把参考资料误当提报。'],
-        ['引到字段', '只有先确定哪一行对应哪个动作，才谈得上把正确的日期和链接填回那一行。']
+        ['先报答案', '刚才读到的只有一条 SeaTalk 消息，MD 实际要核对三项提报。前两项都属于 Deep Discount，但产品提报和反向提名各走一个入口；第三项是 Voucher 的线下表格。'],
+        ['顺着三行讲', '每项要做的动作和截止时间不同：17 日产品提报，18 日反向提名最后上传，6 日优惠券提报。右边的日期不能交换。'],
+        ['引到问题', '如果 Agent 只按一条消息出一行，肯定会漏。即使分成三行，也可能把日期或平台填错，所以我们去看错例。']
       ],
       en: [
-        ['Read the hierarchy.', 'This is one SeaTalk message with two campaigns. Deep Discount has two CMT actions; the voucher branch uses one offline sheet with Wishlist and Self Nomination tabs.'],
-        ['Define the row.', 'MDs review the actionable submission entry, not a whole message and not every link. One row per message misses actions; one row per link over-splits references.'],
-        ['Lead to fields.', 'Once the row boundary is clear, we can bind the correct date and link to that action.']
+        ['Give the answer.', 'The input is one SeaTalk message, but MDs need to review three submission items. The first two belong to Deep Discount and use different entries. The third is the Voucher sheet.'],
+        ['Walk through the rows.', 'The action and deadline differ for each: product nomination on July 17, reverse nomination final upload on July 18, and voucher nomination on July 6.'],
+        ['Lead to the failures.', 'One row per message misses actions. Even with three rows, dates and platforms can still be assigned incorrectly.']
       ]
     });
     Object.assign(narration[4], {
-      title: '字段为什么会填错行', chapter: 'Field evidence', time: '约 50 秒',
-      source: '7.18 Global Deals Day 原消息、解析 Prompt 的平台与时间规则',
+      title: 'v1 容易在哪里理解错', chapter: 'Three failure modes', time: '约 45 秒',
+      source: '7.18 Global Deals Day 原消息、历史 P0 问题整理与解析 Prompt',
       url: null,
       zh: [
-        ['聚焦一行', '现在只看 Deep Discount 的产品提报。原文里，动作后面紧跟 17 July 5 pm 和含 campaign / session ID 的链接。这些线索共同属于同一行。'],
-        ['解释误读', 'Seller Centre 是文案中的叫法，不能直接作为最终平台。URL 指向 CMT。更下方的 18 July 和 6 July 属于其他提报动作，即使也被抽到，不能回填进这行。'],
-        ['引到规则', '这就是为什么我们需要规定字段证据顺序和就近绑定，而不是只要求模型“把所有日期抽出来”。']
+        ['第一种：拆错', 'Agent 可能把整条消息压成一行，漏掉另外的提报动作；反过来，看到好几个参考链接也可能拆出不存在的提报。'],
+        ['第二种：填错', '它能认出 17 日、18 日和 6 日，却未必知道各自对应什么动作。抽到了日期，不代表这一行就填对了。'],
+        ['第三种：认错', '比如文案写 Seller Centre，实际入口链接指向 CMT。企业内部还有很多这样的叫法，段落标题也不能直接当标准活动名。']
       ],
       en: [
-        ['Focus on one row.', 'The product nomination has its own action, 17 July deadline, and campaign/session URL. These clues belong together.'],
-        ['Explain the misread.', 'Seller Centre is wording in the message, while the URL identifies CMT. The later dates belong to other actions and cannot be borrowed by this row.'],
-        ['Lead to rules.', 'That is why the prompt needs evidence order and local binding, not just an instruction to extract every date.']
+        ['First: wrong split.', 'The agent could collapse the entire message into one row and miss actions, or split reference links into spurious items.'],
+        ['Second: wrong assignment.', 'Recognizing July 17, July 18, and July 6 does not mean the dates were attached to the right actions.'],
+        ['Third: wrong interpretation.', 'Seller Centre is wording in the message, while the URL points to CMT. Internal terms and section headings can also mislead the model.']
       ]
     });
     Object.assign(narration[5], {
-      title: '把业务判断写进 Agent 的三层约束', chapter: 'How quality improved', time: '约 1 分钟',
+      title: '我们怎样把错例变成规则', chapter: 'What we changed', time: '约 1 分钟',
       source: '分享者提供的解析 Agent Prompt、business glossary 背景；当前人工介入改动口径',
       url: null,
       zh: [
-        ['第一层：确定对象', '我们从 P0 活动消息开始，按独立的提报入口或动作拆行。Task、Campaign、Session ID 和主提报链接是线索；KMS 与 Tracker 作为参考，不因此新建一行。'],
-        ['第二层：给字段找证据', '先固定输出字段，再在 Prompt 中规定证据顺序。日期要和动作绑定，EOD 归一化；平台优先看 URL 和 ID。不能从知识库案例借用当前消息没有的链接或时间。'],
-        ['第三层：补业务语义', 'business glossary 解释内部术语，Campaign KB 和 MD_KB 给标准活动名、类型及优先级。我们用 MD 复核持续调整这些约束。目前按人工介入改动情况衡量，解析准确率稳定在 96%。下一页是 M2 处理消息本身缺失的信息。']
+        ['对应拆错', '我们先用重要活动的真实消息定清楚什么算独立提报：有自己的动作和入口才单独成行。参考资料和追踪链接不因此多造一行。'],
+        ['对应填错', '我们明确输出字段，在 Prompt 中要求日期跟对应的动作绑定，平台先看链接和 ID；消息没给出的事实不能从别的案例里借过来。'],
+        ['对应认错', '我们给 Agent 搭载 business glossary 解释内部词，再用活动知识库对齐标准名称、类型和优先级。按目前人工介入改动口径，解析质量稳定在 96%。下一页讲消息没提供的信息怎么补。']
       ],
       en: [
-        ['Set the object boundary.', 'We started with P0 notices and split rows by actionable entries using IDs and primary submission links. KMS and trackers are references, not new rows.'],
-        ['Set field evidence.', 'The prompt specifies output fields and evidence order. Dates bind to their actions, EOD is normalized, and URLs/IDs outrank vague platform wording. KB examples cannot invent current-message links or dates.'],
-        ['Add business meaning.', 'The glossary explains internal terms, while the Campaign KB and MD_KB align names, types, and priorities. MD reviews keep these constraints current. Under the manual-intervention measure, accuracy is stable at 96%. M2 handles facts missing from the message.']
+        ['Fix the split.', 'We used important real notices to define an independent submission action. Reference and tracking links do not create extra rows.'],
+        ['Fix the assignment.', 'The prompt defines output fields and binds dates to actions. URLs and IDs take precedence for platform identification, and facts absent from the current message cannot be borrowed from examples.'],
+        ['Fix the interpretation.', 'The business glossary explains internal terminology. The campaign knowledge base aligns standard names, types, and priorities. Quality is now stable at 96% under the manual-intervention measure. Next, M2 handles facts absent from messages.']
       ]
     });
     narration[6].zh[3][1] = '当时 thread 回复中的补充信息还依赖上游提供 main_message_id，才能把同一讨论串的上下文聚起来。这里说的是那一轮遇到的边界。';
