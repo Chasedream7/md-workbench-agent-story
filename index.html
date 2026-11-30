@@ -61,6 +61,10 @@
   @media(max-height:760px) and (min-width:701px){.plan-slide{gap:10px}.plan-slide .method-table{font-size:13px}.plan-slide .method-table td,.plan-slide .method-table thead th{padding:6px 10px}.plan-slide .method-table .phase-row td{padding:5px 10px}.slide[data-title="先解决一条消息怎么拆、怎么认"] .rule-row{padding:11px 0}.slide[data-title="一条读懂了，多条消息还没接上"] .open-item{padding-top:18px}.slide[data-title="一条读懂了，多条消息还没接上"] .open-item h3{font-size:24px;margin:8px 0 12px}.slide[data-title="我们怎么把解析质量拉起来"] .input-item h3{font-size:21px}.slide[data-title="我们怎么把解析质量拉起来"] .current-result{padding:12px 18px}.finale-slide{gap:17px}.finale-slide h2{font-size:42px}.finale-before,.finale-explain{font-size:18px}.finale-question{padding-top:13px;font-size:17px}.finale-question p{font-size:21px}}
   @media(max-width:1000px){.with-notes .slide[data-title="先解决一条消息怎么拆、怎么认"] .rule-row{grid-template-columns:34px minmax(0,1fr);gap:4px 12px}.with-notes .rule-row:before{grid-row:1 / span 2}.with-notes .rule-row p{grid-column:2}.with-notes .finale-slide h2{font-size:37px}}
   @media(max-width:700px){.plan-slide .method-table{font-size:13px}.plan-slide .method-table th:first-child{width:43%}.plan-slide .method-table td{padding:9px 7px}.plan-slide .method-table tr:not(.phase-row) td:first-child:before{display:block;width:auto;margin-bottom:2px}.slide[data-title="先解决一条消息怎么拆、怎么认"] .rule-row{grid-template-columns:32px minmax(0,1fr);gap:3px 11px;padding:13px 0}.slide[data-title="先解决一条消息怎么拆、怎么认"] .rule-row:before{grid-row:1 / span 2;font-size:15px}.slide[data-title="先解决一条消息怎么拆、怎么认"] .rule-row p{grid-column:2}.slide[data-title="一条读懂了，多条消息还没接上"] .open-grid{gap:26px}.slide[data-title="一条读懂了，多条消息还没接上"] .open-item{padding-top:17px}.slide[data-title="一条读懂了，多条消息还没接上"] .open-item h3{font-size:23px;margin:8px 0}.slide[data-title="我们怎么把解析质量拉起来"] .input-grid{gap:23px}.slide[data-title="我们怎么把解析质量拉起来"] .input-item{padding-top:12px}.slide[data-title="我们怎么把解析质量拉起来"] .input-item h3{font-size:21px}.slide[data-title="我们怎么把解析质量拉起来"] .current-result{padding:14px}.finale-slide h2{font-size:35px}.finale-before,.finale-explain{font-size:18px}.finale-question{font-size:17px}.finale-question p{font-size:21px}}
+  .cycle-slide{gap:20px}.cycle-slide .deck-lead{max-width:1080px}.cycle-map{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"sample parse" "tune review";column-gap:110px;row-gap:54px;max-width:1080px;width:100%;margin:2px auto}.cycle-node{min-height:136px;border-top:3px solid var(--ink);padding:15px 10px 5px 0}.cycle-node[data-step="1"]{grid-area:sample}.cycle-node[data-step="2"]{grid-area:parse;border-color:var(--blue)}.cycle-node[data-step="3"]{grid-area:review;border-color:var(--red)}.cycle-node[data-step="4"]{grid-area:tune;border-color:var(--green)}.cycle-node .step{font:700 12px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--muted)}.cycle-node h3{font-size:25px;margin:7px 0 5px}.cycle-node p{font-size:17px;color:var(--muted)}.cycle-arrow{position:absolute;font-size:34px;line-height:1;color:var(--red);transform:translate(-50%,-50%)}.cycle-arrow.top{left:50%;top:24%}.cycle-arrow.right{left:76%;top:50%}.cycle-arrow.bottom{left:50%;top:76%}.cycle-arrow.left{left:24%;top:50%}.cycle-output{border-left:3px solid var(--green);background:var(--green-soft);padding:13px 19px;font-size:17px;max-width:1080px;width:100%;margin:0 auto}.cycle-output strong{color:var(--green)}.story-rows{border-top:3px solid var(--ink)}.story-row{display:grid;grid-template-columns:58px 235px minmax(0,1fr);gap:18px;align-items:start;padding:21px 0;border-bottom:1px solid var(--line)}.story-row .num{font:700 19px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--red)}.story-row strong{font-size:22px;line-height:1.4}.story-row p{font-size:18px;line-height:1.55;color:#4e5853}.solution-rows .num{color:var(--green)}.solution-rows strong{color:var(--green)}.story-tail{font-size:20px;line-height:1.55;border-left:3px solid var(--blue);padding-left:18px}.story-tail strong{color:var(--blue)}
+  @media(max-height:760px) and (min-width:701px){.cycle-slide{gap:13px}.cycle-slide h2{font-size:35px}.cycle-slide .deck-lead{font-size:18px}.cycle-map{row-gap:35px}.cycle-node{min-height:112px;padding-top:10px}.cycle-node h3{font-size:21px;margin:4px 0}.cycle-node p{font-size:15px}.story-row{padding:13px 0}.story-row strong{font-size:19px}.story-row p{font-size:16px}.story-tail{font-size:18px}}
+  @media(max-width:700px){.cycle-slide{justify-content:flex-start}.cycle-map{display:flex;flex-direction:column;gap:13px}.cycle-node{min-height:0;padding:11px 0 0}.cycle-node:not(:last-of-type):after{content:"↓";display:block;font-size:24px;line-height:1;color:var(--red);padding:6px 0 0 12px}.cycle-node:last-of-type:after{content:"↺  回到样本池";display:block;font-size:13px;color:var(--green);padding-top:9px}.cycle-node h3{font-size:21px;margin:3px 0}.cycle-node p{font-size:16px}.cycle-arrow{display:none}.cycle-output{font-size:16px}.story-row{grid-template-columns:32px minmax(0,1fr);gap:2px 12px;padding:15px 0}.story-row .num{grid-row:1 / span 2;font-size:15px}.story-row strong{font-size:20px}.story-row p{grid-column:2;font-size:16px}.story-tail{font-size:17px}}
+  @media(max-width:1000px){.with-notes .cycle-map{column-gap:60px}.with-notes .cycle-node h3{font-size:20px}.with-notes .cycle-node p{font-size:15px}.with-notes .story-row{grid-template-columns:32px minmax(0,1fr);gap:3px 12px}.with-notes .story-row .num{grid-row:1 / span 2}.with-notes .story-row p{grid-column:2}}
 </style>
 </head>
 <body>
@@ -77,8 +81,8 @@
   <div class="workspace" id="workspace">
     <main class="stage" id="stage" aria-label="演示文稿"><section class="slide active demo-slide" data-title="起点是一段 Python，和一张一起检查的表" aria-labelledby="title-1">
       <div class="eyebrow">Python Demo · Studio 11954090</div>
-      <h2 id="title-1">先让 Agent 跑起来，用 Sheet 看真实输出</h2>
-      <p class="deck-lead">工作台部署前，我们用 Python 调 Agent，把结果写进 Google Sheet 和 MD 逐条核对。Agent 能跑出结果，但核对也暴露了解析质量问题。</p>
+      <h2 id="title-1">v1 先跑通：Python 调 Agent，Sheet 看结果</h2>
+      <p class="deck-lead">MD 从 100+ 个 SeaTalk 群接收格式各异的活动通知，需要把非结构化信息变成可确认的字段。工作台部署前，我们先用 Python 调 Agent，写入 Google Sheet 和 MD 核对；能出结果，但拆分和字段仍会错。</p>
       <div class="demo-evidence">
         <div class="demo-code">
           <div class="code-window"><div class="window-head">campaign_breakdown · Notebook [20] · 原码节选</div><pre>try:
@@ -106,22 +110,17 @@
       </div>
       <p class="demo-summary"><a href="https://datasuite.shopee.io/studio?project_code=cncbbi_general&amp;asset_id=11954090" target="_blank" rel="noopener">查看 Studio 源码与输出 <span aria-hidden="true">↗</span></a></p>
     </section>
-<section class="slide plan-slide" data-title="解析 Agent 跑通后的调优计划" aria-labelledby="title-2">
-      <div class="eyebrow">Parsing Agent · Optimization Plan</div><h2 id="title-2">解析 Agent 已跑起来，结果却不够准</h2>
-      <p class="deck-lead">真实消息交给 MD 核对后，拆分、活动名和截止时间等问题逐渐暴露。于是从 P0 活动入手，制定这轮调优计划。</p>
-      <table class="method-table"><thead><tr><th>Task / Feature</th><th>Detail</th></tr></thead><tbody>
-        <tr class="phase-row"><td colspan="2">围绕已有解析 Agent 做质量调优</td></tr>
-        <tr><td>筛选 P0 活动消息样本池</td><td>先聚焦最重要的 P0 活动，优先保证高优先级活动解析准确率</td></tr>
-        <tr><td>优化活动解析 Agent</td><td>优化 Agent，跑出 P0 活动的结构化结果</td></tr>
-        <tr><td>业务确认并沉淀标准答案</td><td>让业务确认解析结果是否正确，补充正确字段值，形成可用于调优的真值集</td></tr>
-        <tr><td>用 P0 标准答案调优</td><td>把业务确认结果沉淀成 KB 和调优依据，提升 P0 活动解析准确率</td></tr>
-        <tr><td>做随机抽测和效果验收</td><td>验证对非 KB 中的 P0 消息的解析结果</td></tr>
-        <tr><td>回溯历史数据并同步记录表</td><td>用调优后的 Agent 重新解析历史消息并落标</td></tr>
-        <tr class="phase-row"><td colspan="2">再扩展到会议资料和人工文本输入</td></tr>
-        <tr><td>搭建会议资料活动解析 Agent</td><td>从 BD Call slides / doc 中抽取新活动信息，转化成可输入系统确认的活动信息字段</td></tr>
-        <tr><td>搭建文本解析活动 Agent</td><td>把 MD 输入的自然语言，转换成可输入系统确认的活动信息字段</td></tr>
-      </tbody></table>
-      <p class="source-note">前六项针对已运行 Agent 的解析质量，后两项扩展到不同输入来源。</p>
+<section class="slide cycle-slide" data-title="从真实输出到业务确认的调优循环" aria-labelledby="title-2">
+      <div class="eyebrow">Parsing Agent · Tuning Cycle</div><h2 id="title-2">能跑之后，怎么让它读得准？</h2>
+      <p class="deck-lead">通知格式各异，没有一套字段位置可套。我们从 v1 的真实输出里找错例，再把 MD 的判断送回 Agent。</p>
+      <div class="cycle-map" aria-label="P0 样本、Agent 解析、MD 核对、规则回灌的循环">
+        <div class="cycle-node" data-step="1"><span class="step">01 / INPUT</span><h3>选 P0 消息样本</h3><p>先看最关键的活动通知，也保留原文。</p></div>
+        <div class="cycle-node" data-step="2"><span class="step">02 / PARSE</span><h3>Agent 输出结构化行</h3><p>按活动提报入口拆分，填入固定字段。</p></div>
+        <div class="cycle-node" data-step="3"><span class="step">03 / REVIEW</span><h3>MD 逐条核对</h3><p>指出漏拆、错认和时间串行，确认正确值。</p></div>
+        <div class="cycle-node" data-step="4"><span class="step">04 / TUNE</span><h3>规则与知识回灌</h3><p>更新 Prompt、glossary、KB，再拿消息验证。</p></div>
+        <span class="cycle-arrow top" aria-hidden="true">→</span><span class="cycle-arrow right" aria-hidden="true">↓</span><span class="cycle-arrow bottom" aria-hidden="true">←</span><span class="cycle-arrow left" aria-hidden="true">↑</span>
+      </div>
+      <p class="cycle-output"><strong>交付给 MD：</strong>从一条通知变成可审核的活动提报记录，而不是一段看似完整的总结。</p>
     </section>
 <section class="slide message-slide" data-title="一条消息，整理出几条提报记录？" aria-labelledby="title-3">
       <div class="split">
@@ -161,35 +160,36 @@
         </article>
       </div>
     </section>
-<section class="slide bottleneck-slide" data-title="先解决一条消息怎么拆、怎么认" aria-labelledby="title-4">
-      <div class="eyebrow">当时的卡点 · 单条消息解析</div>
-      <h2 id="title-4">先解决一条消息怎么拆、怎么认</h2>
-      <p class="bottleneck-intro">活动通知不按字段顺序写；一个段落里可能挤着多个活动、入口和截止时间。</p>
-      <div class="rule-list">
-        <div class="rule-row"><strong>拆成几条？</strong><p>按 Task / Campaign / Session ID、链接标签和 DDL 段落切分；每行只保留自己的入口与动作。</p></div>
-        <div class="rule-row"><strong>叫什么、在哪报？</strong><p>标题不直接当活动名；平台先看 URL / ID，Seller Center 不作为最终平台。</p></div>
-        <div class="rule-row"><strong>哪个时间算 DDL？</strong><p>日期和动作就近绑定；EOD、相对日期与活动周期分别处理。</p></div>
+<section class="slide bottleneck-slide" data-title="拆明细后，我们看到三类错因" aria-labelledby="title-4">
+      <div class="eyebrow">MD 核对 · 错例归因</div>
+      <h2 id="title-4">拆开明细，错误不是同一种</h2>
+      <p class="bottleneck-intro">v1 能抽出字段，却常在“这是谁的字段”上犯错。</p>
+      <div class="story-rows">
+        <div class="story-row"><span class="num">01</span><strong>对象边界不固定</strong><p>一条消息可能有一个或多个活动；一个活动也可能有多个提报入口。按消息出一行会漏，见链接就拆又会多。</p></div>
+        <div class="story-row"><span class="num">02</span><strong>字段没有固定位置</strong><p>标题未必是活动名；同一段可能有多个平台、动作和日期。抽到 DDL，不等于知道它属于哪个提报。</p></div>
+        <div class="story-row"><span class="num">03</span><strong>业务语义藏在上下文</strong><p>Seller Centre、KMS 等词不能按字面定平台或入口；提醒、延期也可能是已有活动的后续消息。</p></div>
       </div>
-      <p class="bottleneck-point">我们先把这些判断写成规则和 P0 KB，<strong>单条消息才有了稳定的解析边界。</strong></p>
+      <p class="story-tail">本质上是<strong>对象、字段、证据</strong>三层判断没有对齐。</p>
     </section>
-<section class="slide bottleneck-slide" data-title="一条读懂了，多条消息还没接上" aria-labelledby="title-5">
-      <div class="eyebrow">当时的卡点 · 跨消息关系</div>
-      <h2 id="title-5">一条读懂了，多条消息还没接上</h2>
-      <p class="bottleneck-intro">创建、提醒、延期和纠错，可能分散在同一个活动的不同消息里。</p>
-      <div class="open-grid">
-        <div class="open-item"><span class="status">当时的方向 · 版本</span><h3>同一活动，反复出现</h3><p>用 link、Campaign ID 或 Task ID 识别关联，让提醒与延期进入同一活动的不同版本。</p></div>
-        <div class="open-item"><span class="status">当时的方向 · Thread</span><h3>关键信息藏在回复里</h3><p>按 main_message_id 聚合回复；也考虑查询 CMT / TS Tool 补齐系统信息。</p></div>
+<section class="slide bottleneck-slide" data-title="对应地，我们改了三层" aria-labelledby="title-5">
+      <div class="eyebrow">从错因到解法</div>
+      <h2 id="title-5">不是加一句“请准确提取”</h2>
+      <p class="bottleneck-intro">每类错误，都需要一个能被业务复核的约束。</p>
+      <div class="story-rows solution-rows">
+        <div class="story-row"><span class="num">01</span><strong>先选 P0，再按入口拆</strong><p>先集中核对关键活动；按 Task / Campaign / Session ID 或主提报链接切行，每行只绑定自己的动作、链接和 DDL。</p></div>
+        <div class="story-row"><span class="num">02</span><strong>定 Output，再定 Prompt</strong><p>明确活动名、平台、提报类型、ID、链接、动作、deadline/event 等字段；给每个字段规定证据顺序与缺失值处理。</p></div>
+        <div class="story-row"><span class="num">03</span><strong>补术语与业务标准答案</strong><p>glossary 解释内部词，Campaign KB / MD_KB 对齐标准名称、类型与优先级；MD 确认的错例回到规则和样本池。</p></div>
       </div>
-      <p class="bottleneck-point"><strong>这里卡住的是消息之间的关系，</strong>不只是单条消息的抽取质量。</p>
+      <p class="story-tail">先定义<strong>一行是什么</strong>，再约束<strong>一列凭什么填</strong>。</p>
     </section>
 <section class="slide bottleneck-slide" data-title="我们怎么把解析质量拉起来" aria-labelledby="title-6">
-      <div class="eyebrow">解析 Agent · 业务知识与证据规则</div>
-      <h2 id="title-6">我们怎么把解析质量拉起来</h2>
-      <p class="bottleneck-intro">Seller Centre、KMS、Error Fix 这些业务说法，模型按字面理解就容易认错平台、入口或消息版本。</p>
+      <div class="eyebrow">规则落到真实消息</div>
+      <h2 id="title-6">同一个词，不能只看字面</h2>
+      <p class="bottleneck-intro">Prompt 负责证据顺序，glossary 和 KB 负责业务语境；它们在具体误读上才有意义。</p>
       <div class="input-grid">
-        <div class="input-item"><h3>Business glossary</h3><p>给 Agent 补企业内部词汇的业务语境，先认清系统、操作和参考资料各是什么。</p></div>
-        <div class="input-item"><h3>Campaign KB / MD_KB</h3><p>匹配活动名称和别名；标准活动名、类型、优先级取自同一条 KB 记录，不跨活动拼接。</p></div>
-        <div class="input-item"><h3>Prompt 约束证据</h3><p>先判断是否活动消息，再按 ID、链接和动作切行；URL / ID 优先，KB 案例不能补写当前消息的链接或 DDL。</p></div>
+        <div class="input-item"><h3>Seller Centre</h3><p>它是文案里的入口说法，不是最终平台。7.18 的 campaign / session URL 指向 CMT。</p></div>
+        <div class="input-item"><h3>KMS / Tracker</h3><p>参考链接要保留标签，但不能因为出现了链接，就另造一条提报记录。</p></div>
+        <div class="input-item"><h3>Deadline / EOD</h3><p>时间要与动作同一行；EOD 需归一化，活动期不能误当作报名截止。</p></div>
       </div>
       <div class="current-result"><strong>96%</strong><p>当前按人工介入改动情况衡量，<br>解析准确率稳定在这一水平。</p></div>
     </section>
@@ -235,7 +235,7 @@
     <li><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1jpiRtb1Ma6rhP-mXW3n7iRXlLT9hDe9tn-1GTWX7krA/edit">7.18 Global Deals Day 示例</a><small>第 3 页消息全文由分享者提供，原始案例亦见项目分享 PPT。</small></li>
     <li><a target="_blank" rel="noopener" href="https://datasuite.shopee.io/studio?project_code=cncbbi_general&amp;asset_id=11954090">早期 Python Demo · Studio 11954090</a><small>第 1 页为 Notebook [20] 源码节选及 [22] 的同一案例结果截图；仅代表该次运行。</small></li>
     <li><a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/17XG4bbdv_fxCYy2XBs0bXIy2nxEsAgstZ32TLt_J3dA/edit?gid=131920553#gid=131920553">历史 P0 解析问题表</a><small>历史样本用于问题分类和排优先级，未在本页展示为优化前后对比。</small></li>
-    <li>解析 Agent Prompt 与 business glossary<small>第 6 页依据分享者提供的 Prompt 和 glossary 背景；术语举例只展示可核实的解析规则，不代替线上知识库内容。</small></li>
+    <li>解析 Agent Prompt 与 business glossary<small>第 4–6 页依据问题整理、解析 Prompt 和 glossary 背景；示例仅展示可核实的规则，不代替线上知识库内容。</small></li>
     <li>M2 产品设计<small>系统补齐、来源优先级及已有活动关联。内部文档未随公开演示稿发布。</small></li>
     <li>get_confirmed_caimpaign_history<small>已建设。固定回归集为下一步完善项。</small></li>
   </ol><p class="status-line">整理于 2026-11-27 · 内部分享</p></dialog>
@@ -243,64 +243,75 @@
     const narration = [{"title":"一条消息，整理出几条提报记录？","chapter":"Opening question","time":"约 1 分钟","source":"分享 PPT 第 2 页的 7.18 Global Deals Day 示例","url":"https://docs.google.com/presentation/d/1jpiRtb1Ma6rhP-mXW3n7iRXlLT9hDe9tn-1GTWX7krA/edit","zh":[["指消息，停顿","假设你是负责这个活动的 MD。这条消息里同时有深度折扣和优惠券两个活动，三个报名入口。你觉得应该整理出几条可审核的提报记录？"],["揭晓答案","业务上应是三条：两个 CMT 入口，分别对应产品提报和反向提名，另一个是线下 GSheet。每条都有自己的 DDL 和入口。"],["引出问题","要稳定得到这个结果，Agent 需要先理解消息、活动和提报入口之间的关系。后面几页就是我们遇到并解决的具体问题。"]],"en":[["Point to the message and pause.","Imagine you are the MD handling this announcement. It contains a deep-discount campaign and a voucher campaign, with three submission entries. How many reviewable records should we produce?"],["Reveal the answer.","The business answer is three: two CMT entries for product nomination and reverse nomination, plus one offline GSheet for vouchers. Each has its own deadline and entry."],["Introduce the challenge.","To produce this reliably, the agent has to understand the relationship between a message, a campaign, and each nomination entry. The next pages show the specific problems we met and how we solved them."]]},{"title":"起点是一段 Python，和一张一起检查的表","chapter":"The first demo","time":"约 1 分钟","source":"早期 Python Demo · Studio 11954090","url":"https://datasuite.shopee.io/studio?project_code=cncbbi_general&asset_id=11954090","zh":[["回到项目起点","工作台还没有部署到服务器的时候，我先用 Python 调 Agent，把解析结果输出到 Google Sheet，和 MD 一起逐条检查。"],["讲为什么先做 Demo","当时想验证的问题很直接：给 Agent 一条 Local 通知，它能不能整理出 MD 真正需要的信息？表格让我们尽早看到真实输出，也让 MD 能具体指出哪里有问题。"],["引出迭代","我们就是从这些真实输出里，逐渐把业务判断一条条定下来。"],["补充工程迭代","随着脚本持续运行，我们又改成每条消息处理完就保存结果，并将该消息的全部 rows 交给 M2。已经成功写入的结果可以保留，失败也有具体消息可追。"]],"en":[["Return to the beginning.","Before the workbench was deployed on a server, I used Python to call the agent and write the parsing results to Google Sheets. MDs and I reviewed those results together."],["Explain the purpose.","We wanted to answer a simple question. Could the agent take a Local announcement and organize the information that an MD actually needed? The sheet helped us inspect real outputs and collect specific feedback."],["Introduce iteration.","Those real outputs are exactly where we started turning business judgment into explicit rules."],["Mention the workflow change.","As we continued running the script, we saved results after each message and passed that message’s complete set of rows to M2. Saved outputs remained available, and failures could be traced to individual messages."]]},{"title":"整体调优路径","chapter":"Tuning loop","time":"约 1 分钟","source":"用户补充的 Task / Feature 清单","url":null,"zh":[["讲主线","我先说明整个做法。前面六个动作是一个调优循环：先选 P0 样本，跑解析，业务确认并形成真值集，再把标准答案沉淀进 KB，最后做随机抽测和历史回溯。"],["讲扩展","后面两个 Agent 把同样的结构化能力扩展到会议资料和 MD 输入的自然语言。"],["回到后面几页","接下来我会回到 7.18 这条消息，具体讲我们在调优里遇到的几类问题，以及对应的判断规则。"]],"en":[["Explain the loop.","First, the overall approach. The first six items form a tuning loop: select P0 samples, run parsing, have the business confirm and produce ground truth, store those answers in the knowledge base, then run random tests and backfill history."],["Explain the extensions.","The last two agents extend the same structuring capability to BD Call materials and free-form text entered by MDs."],["Link to the rest.","I will now return to the 7.18 message and walk through the specific problems we met in this loop, together with the rules we used to solve them."]]},{"title":"问题一：先搞清楚“可处理对象”","chapter":"Campaign boundaries","time":"约 1.5 分钟","source":"7.18 示例、MY Task 15597/15598、Contingency 多团队链接","url":null,"zh":[["先讲 7.18","这条消息同时有三个提报入口，它们不是重复信息，而是三个需要独立审核的原子记录。所以不能粗暴地按“一条消息一条记录”处理。"],["再讲反向案例","但反过来，另一条 Contingency 消息里有八个团队链接，Agent 曾把它们拆成多个活动。业务上它们属于同一个活动，只应由 MD 选择 CB 或 CNLS 继续解读。"],["讲解法","所以第一步不是急着抽字段，而是先定义消息、活动和提报子项之间的关系。Task ID、Session ID 和 GSheet link 是拆分的依据，团队链接则是保留在同一活动下的内容。"],["讲影响","把对象关系定清楚之后，多 Task 漏提和团队链接过度拆分的问题开始收敛。"]],"en":[["Start with 7.18.","This message contains three nomination entries. They are not duplicates; they are three atomic records that need independent review. A simple rule of one record per message would not work."],["Show the reverse case.","In a different Contingency message, eight team links were once split into multiple activities. In the business they belong to one campaign. The MD selects the CB or CNLS sheet for the team they support."],["Explain the solution.","The first step is not extracting fields immediately. We define the relationship between message, campaign, and nomination task. Task ID, Session ID, and GSheet link drive splitting. Team links stay inside the same campaign."],["Explain the impact.","Once the object relationship was clear, we reduced both missed task IDs and over-splitting of team links. Team-link merging is still in production validation."]]},{"title":"问题二：标题、平台和活动名容易混","chapter":"Name and platform","time":"约 1.5 分钟","source":"历史 P0 问题表 · 平台识别和段落标题问题","url":"https://docs.google.com/spreadsheets/d/17XG4bbdv_fxCYy2XBs0bXIy2nxEsAgstZ32TLt_J3dA/edit?gid=131920553#gid=131920553","zh":[["讲标题问题","有些段落标题看起来像活动名，实际只是提醒或链接标签。我们在 KB 里补充标准活动名，并明确标题不能直接当 campaign name。"],["讲平台问题","Seller Center 经常出现在文案里，但它不是我们最终的平台枚举。7.18 示例里虽然有 Seller Centre，实际平台是 CMT，因为有 campaign / session 信息。"],["讲解法","所以我们把判断顺序定成：URL 和 ID 优先，其次是明确平台词，再是上下文和 KB。字段出错时，可以沿着这条证据链查。"]],"en":[["Explain the title issue.","Some section headings look like campaign names but are only reminders or link labels. We added standard names to the knowledge base and made clear that a heading cannot be used as the campaign name."],["Explain the platform issue.","Seller Center often appears in announcements, but it is not our final platform value. In the 7.18 example, the platform is CMT because the message contains campaign and session information."],["Explain the solution.","We fixed an evidence order: URL and ID first, then explicit platform wording, then context and knowledge base. When a field is wrong, we can trace it along that evidence chain."]]},{"title":"问题三：一条消息里有好几个时间","chapter":"Dates and deadlines","time":"约 1.5 分钟","source":"7.18 示例和历史 DDL 规则","url":null,"zh":[["指时间","7.18 这条消息里，17 July 5pm 是产品提报截止，18 July 5pm 是反向提名最后上传，6 July EOD 是优惠券截止。它们分别属于不同的提报入口。"],["讲为什么容易错","同一句话里可能还有活动周期、卖家反馈时间和任务结束时间。如果不绑定动作，模型会把时间抽出来却不知道它对应什么。"],["讲解法","我们把 deadline 和 event 成对处理，EOD 统一成 23:59:59，相对日期用消息发送时间，活动周期不当作报名截止。"],["讲影响","这样时间字段不再串台，下游通知也能引用正确的 DDL。"]],"en":[["Point to the dates.","In the 7.18 message, 17 July 5pm is the product nomination deadline, 18 July 5pm is the final upload for reverse nomination, and 6 July EOD is the voucher deadline. Each belongs to a different entry."],["Explain the failure mode.","The same message can also contain the campaign period, seller feedback time, and task closing time. Without binding a date to its action, the model can extract a time without knowing what it refers to."],["Explain the solution.","We extract deadlines together with their events, normalize end-of-day to 23:59:59, resolve relative dates against the message sent time, and do not treat campaign periods as nomination deadlines."],["Explain the impact.","The time fields no longer get mixed up, and downstream notifications can reference the correct deadline."]]},{"title":"问题四：消息写不全，MD 还得查系统","chapter":"Enrichment","time":"约 1.5 分钟","source":"M2 Prompt 与产品设计","url":null,"zh":[["引入问题","整理出结构化记录后，MD 说信息还不够。通知常只写你要做什么，活动周期、系统字段还得打开 CMT 或 TS Tool 查。"],["介绍 M2","所以我们加入 M2，让它查询 CMT 和 TS Tool，补齐可获得的信息，并查询工作台已有活动。"],["讲冲突和版本","接上查询后还要处理冲突：基础信息看底表，最新报名 DDL 看消息。同一活动的提醒和更新要归并，而不是又新建一个活动。"],["讲边界","thread 回复里的补充信息仍依赖上游把 main_message_id 洗进来，这一项还待解决。"]],"en":[["Introduce the problem.","After we had structured records, MDs said the information was still incomplete. Announcements often state what to do, while campaign dates and system fields live in CMT or TS Tool."],["Explain M2.","We added M2 to query CMT and TS Tool, fill the available gaps, and check existing campaigns in the workbench."],["Explain conflicts and versions.","Queries also introduce conflicts. Core details can use system tables, while the latest nomination deadline uses the message. Reminders and updates must merge into the existing campaign instead of creating a new one."],["Explain the boundary.","Information spread across thread replies still needs upstream main_message_id support before we can aggregate that context."]]},{"title":"MD 改过一次，下一次能用上吗？","chapter":"Learning from MD review","time":"约 1.5 分钟","source":"确认差异分析和 get_confirmed_caimpaign_history","url":null,"zh":[["从人工审核切入","工作台开始使用后，MD 每天会确认和修正解析结果。我们保留 Parsed 和 Confirmed，逐字段比较差异。"],["讲沉淀","结合业务复核，我们把核验正确的案例沉淀下来，把重复出现的问题写成规则。"],["指 Tool","我们做了 get_confirmed_caimpaign_history，向 Agent 提供人工核验正确的历史消息和最终结果。确认可能补入原消息没有的事实，所以案例要结合来源和修改原因筛选。"],["讲下一步","下一步是固定回归集。Prompt、KB 或工具更新后，比较字段一致性、活动归并和人工修改量，验证改动是否真的有效。"]],"en":[["Start with MD review.","Once MDs began using the workbench, their confirmations and corrections became a growing source of feedback. We retain the Parsed and Confirmed results and compare them field by field."],["Explain the loop.","We review the differences, select verified examples, and turn recurring corrections into reusable rules."],["Point to the tool.","We built get_confirmed_caimpaign_history to give the agents reference messages and final outputs that MDs verified as correct. Confirmation can add facts missing from the original message, so we also consider the source and reason for each change."],["Describe the next step.","The next step is a fixed regression set. After prompt, knowledge, or tool updates, we will compare field agreement, campaign grouping, and manual corrections to evaluate the changes."]]},{"title":"每轮 bad case 都在让业务判断更显式","chapter":"Takeaways","time":"约 45 秒","source":"本次实践总结","url":null,"zh":[["回到开场","回到 7.18 那条消息，它背后不只是字段抽取，而是对象关系、证据来源和业务口径。"],["讲收获","每一轮 bad case 都让我们把原本在 MD 经验里的判断，变成 Agent 可以使用的规则、工具和案例。"],["结束","今天主要讲问题和解法。具体实现我先到这里，感兴趣的同事欢迎会后私戳我。"]],"en":[["Return to the opening.","Behind the 7.18 message, the work is not only field extraction. It is object relationships, evidence sources, and business definitions."],["Share the learning.","Each review helped us turn judgment that lived in MD experience into rules, tools, and examples that the agent can use."],["Close.","I focused on the problems and solutions today. I’ll stop here. Feel free to message me after the session if you’d like to discuss the implementation."]]}];
     [narration[0], narration[1], narration[2]] = [narration[1], narration[2], narration[0]];
     narration[0].zh[0][0] = '从项目起点讲起';
-    narration[0].zh[0][1] = '工作台还没有部署到服务器的时候，我们先用 Python 调 Agent，把解析结果输出到 Google Sheet，和 MD 一起逐条检查。';
+    narration[0].zh[0][1] = 'MD 从一百多个 SeaTalk 群收到活动通知，写法各不相同。工作台还没部署到服务器时，我们的 v1 是用 Python 调 Agent，把解析结果输出到 Google Sheet，和 MD 逐条检查。';
     narration[0].en[0][0] = 'Start with the first demo.';
-    narration[0].en[0][1] = 'Before the workbench was deployed on a server, we used Python to call the agent and wrote the parsing results to Google Sheets. We reviewed those results with MDs.';
+    narration[0].en[0][1] = 'MDs received campaign notices from over a hundred SeaTalk groups in different formats. Before the workbench was deployed, our v1 used Python to call the agent and wrote results to Google Sheets for review with MDs.';
     narration[0].zh.splice(3, 1);
     narration[0].en.splice(3, 1);
     narration[0].zh[2][1] = '这个单次运行的例子里，同一条 7.7 Co-Fund Voucher 消息被整理成卖家后台自主报名和线下 Google Sheet 两种入口，截止时间分别绑定到各自的提报记录。它展示的是处理结果，不是整体准确率。';
     narration[0].en[2][1] = 'In this single run, one 7.7 Co-Fund Voucher message produced two entries: Seller Centre self-nomination and an offline Google Sheet, each with its own deadline. This is an example of the output, not a quality metric.';
-    narration[0].zh.push(['引出调优计划', 'Demo 证明 Agent 已经能处理消息，但和 MD 逐条核对时也发现拆分、名称和时间仍会出错。下一页的计划就是为了解决这些解析质量问题。']);
-    narration[0].en.push(['Introduce the tuning plan.', 'The demo showed that the agent could process messages. Reviewing the rows with MDs also exposed errors in splitting, names, and deadlines. The next page is the plan to improve that existing agent.']);
-    narration[1].title = '解析 Agent 跑通后的调优计划';
-    narration[1].zh[0][1] = '这个计划不是从零搭 Agent。解析 Agent 当时已经能跑，但拿真实活动消息和 MD 核对后，发现拆分、活动名、截止时间等结果不够准。于是先从 P0 消息入手，建立业务确认的标准答案，再据此调优。';
-    narration[1].zh[1][1] = '后面两个 Agent 把同样的结构化能力扩展到会议资料和 MD 输入的自然语言。';
-    narration[1].zh[2][1] = '下一页看一条完整的 7.18 消息，后面再讲这轮调优中遇到的具体问题和判断规则。';
-    narration[1].en[0][1] = 'This plan did not start from a blank agent. The parsing agent was already running, but reviewing real campaign messages with MDs exposed errors in splitting, campaign names, and deadlines. We therefore started with P0 messages, established business-confirmed answers, and used them to tune the agent.';
-    narration[1].en[1][1] = 'The last two agents extend the same structuring capability to BD Call materials and free-form text entered by MDs.';
-    narration[1].en[2][1] = 'The next page shows the complete 7.18 message. The following pages explain the specific issues and decision rules from this tuning work.';
-    narration[2].source = '分享者提供的 7.18 Global Deals Day 消息原文';
-    narration[2].zh[2][1] = '这条消息看起来就是一段活动通知，但要变成 MD 能用的记录，里面有很多隐含判断。接下来按我们当时的推进顺序讲：单条消息先怎么解析，跨消息怎么关联，以及我们怎么用 MD 的复核把质量拉起来。';
-    narration[2].en[2][1] = 'This looks like an ordinary campaign announcement, but turning it into records MDs can use takes a lot of implicit judgment. Next, we will follow our work in order: parse one message, connect related messages, then use MD review to improve quality.';
-    Object.assign(narration[3], {
-      title: '先解决一条消息怎么拆、怎么认', chapter: 'Parsing one message', time: '约 45 秒',
-      source: '用户提供的问题整理表 · 问题 1–4',
-      url: null,
+    narration[0].zh.push(['说出 v1 的问题', '它证明非结构化通知能先变成一张可核对的表，但一条消息不一定只对应一行。拆分边界、活动名、平台和 DDL 都可能错。我们因此从真实输出开始反推业务规则。']);
+    narration[0].en.push(['State the v1 limitation.', 'It proved that free-form notices could become reviewable rows, but one message did not always equal one row. Boundaries, names, platforms, and deadlines could still be wrong, so we worked backward from the outputs.']);
+    Object.assign(narration[1], {
+      title: '从真实输出到业务确认的调优循环', chapter: 'Tuning cycle', time: '约 1 分钟',
+      source: 'v1 Python Demo、P0 样本与 MD 复核流程', url: null,
       zh: [
-        ['讲第一轮卡点', 'Agent 已经能跑，但一条通知里可能同时有多个活动、多个入口和好几个时间。我们最先卡在：到底应该拆出几条记录，每一条属于哪个活动。'],
-        ['讲怎么推进', '于是我们把拆分边界、活动名和平台的证据顺序、DDL 与动作的绑定规则写清楚。比如 Seller Center 只是文案里的入口词，最终平台还得看 URL 和 ID。这一轮问题后来解决了，单条消息的解析有了共同口径。']
+        ['指输入', '我们要解决的是一百多个 SeaTalk 群里形态各异的活动通知，如何变成 MD 能确认的结构化提报记录。v1 已经能跑，问题是读得不够准。'],
+        ['顺时针讲循环', '先选 P0 消息，Agent 按入口输出行，MD 逐条核对，把漏拆、错认和时间串行指出来。我们再把判断写回 Prompt、business glossary 和 KB，拿消息重新验证。'],
+        ['带出案例', '这个循环不是一次性的项目计划。下一页看一条完整的通知，就能明白为什么先要定义“行”是什么。']
       ],
       en: [
-        ['Describe the first bottleneck.', 'The agent was running, but one notice could contain several campaigns, nomination entries, and dates. Our first challenge was deciding how many records to create and which campaign each belonged to.'],
-        ['Explain the work.', 'We defined row boundaries, the evidence order for names and platforms, and how deadlines bind to actions. Seller Center, for example, is wording in the message; the final platform depends on the URL and ID. We later resolved this first set of issues and established a shared convention for parsing one message.']
+        ['Start with the input.', 'The challenge was turning differently written notices from more than a hundred SeaTalk groups into structured nomination records MDs could review. V1 ran, but was not accurate enough.'],
+        ['Walk clockwise around the loop.', 'We selected P0 messages, parsed rows by entry, had MDs review missed splits and wrong fields, then fed those decisions back into the prompt, business glossary, and KB before testing again.'],
+        ['Introduce the example.', 'This was an iteration loop, not a one-time project checklist. The next full notice shows why we first had to define what one row means.']
+      ]
+    });
+    narration[2].source = '分享者提供的 7.18 Global Deals Day 消息原文';
+    narration[2].zh[2][1] = '这是一条 SeaTalk 消息，不是三条消息。它包含两个活动、三个提报入口，而且截止时间各不相同。我们先看明细核对时，为什么会解析错。';
+    narration[2].en[2][1] = 'This is one SeaTalk message, not three messages. It contains two campaigns and three nomination entries with different deadlines. We will now look at why detailed review exposed errors.';
+    Object.assign(narration[3], {
+      title: '拆明细后，我们看到三类错因', chapter: 'Why v1 missed', time: '约 50 秒',
+      source: '7.18 消息、历史 P0 问题整理与业务复核',
+      url: null,
+      zh: [
+        ['第一类：对象', '一条消息可能有多个活动，一个活动也可能有多个提报入口。按消息出一行会漏；把所有链接都拆成行，又会把参考资料和团队链接误当提报。'],
+        ['第二类：字段', '消息没有固定模板。标题可能是段落标签而非活动名，几个 DDL 混在一起时，抽到日期还要知道它对应哪个动作和入口。'],
+        ['第三类：语义', 'Seller Centre 是文案用语，KMS 可能是参考资料；提醒、延期又可能是同一活动的另一条消息。模型只看字面，容易把平台、入口和版本认错。']
+      ],
+      en: [
+        ['Object boundaries.', 'A message can contain several campaigns, and a campaign can contain several nomination entries. One row per message misses entries, while one row per link over-splits references.'],
+        ['Field context.', 'Notices have no fixed template. A heading may not be the campaign name, and a date must be bound to its own action and entry.'],
+        ['Business semantics.', 'Seller Centre is wording, KMS can be a reference, and reminders may update an existing campaign. Literal reading misclassifies platform, entry, or version.']
       ]
     });
     Object.assign(narration[4], {
-      title: '一条读懂了，多条消息还没接上', chapter: 'Across messages', time: '约 40 秒',
-      source: '用户提供的问题整理表 · 问题 6–7',
+      title: '对应地，我们改了三层', chapter: 'Three interventions', time: '约 50 秒',
+      source: '解析 Agent Prompt、business glossary 与 Campaign KB / MD_KB',
       url: null,
       zh: [
-        ['从单条转到多条', '单条消息的规则定下来后，我们又卡在同一个活动的提醒、延期和名单更新。那时的问题表把版本关联列为未解决，方向是用 link 或 ID 认出同一活动，再把不同版本交给 MD 确认。这里讲的是当时的排查过程。'],
-        ['讲 thread', '另一类是主消息很短，链接和 DDL 在 thread 回复里。我们当时讨论两条路：上游带来 main_message_id 再聚合，或下游查 CMT、TS Tool 补齐。它们都在解决“消息之间怎么相认”。下一页看我们如何用 MD 的复核持续改解析。']
+        ['对应对象边界', '先选 P0 消息，把一行定义成一个可处理的提报入口。在线 ID 和真正用于提报的 GSheet 是切分依据；参考链接不单独成行。'],
+        ['对应字段上下文', '明确 JSON output schema，再用 Prompt 规定每列的证据。活动名、平台、提报类型、ID、链接、动作和 deadline/event 都要有来源；未知就留空，不拿 KB 示例的时间填当前消息。'],
+        ['对应业务语义', '用 business glossary 解释内部词，Campaign KB / MD_KB 对齐标准活动名、类型、优先级。MD 确认的错例继续进入样本和规则。后面 M2 再处理系统补齐与跨消息归并。']
       ],
       en: [
-        ['Move across messages.', 'After defining the rules for one message, we faced reminders, extensions, and seller-list updates for the same campaign. The issue sheet marked version linking unresolved at that time. Our direction was to use links or IDs to recognize the campaign and keep versions for MD review. This is a look back at that stage.'],
-        ['Explain threads.', 'Sometimes a short main message gets its link or deadline in a thread reply. We discussed two paths: aggregate with an upstream main_message_id, or fill gaps through CMT and TS Tool downstream. Both addressed the relationship between messages. The next slide shows how MD review improved parsing.']
+        ['Match the object boundary.', 'We started with P0 messages and defined a row around one actionable nomination entry. Online IDs and primary submission sheets split rows; reference links do not.'],
+        ['Match the field context.', 'We fixed the JSON output schema and then specified evidence for each column: name, platform, type, IDs, links, actions, and deadline/event. Unknowns stay empty; KB examples cannot supply current-message facts.'],
+        ['Match business semantics.', 'The glossary explains internal terms, the campaign KB aligns standard name, type, and priority, and MD-confirmed errors become new examples and rules. M2 then handles system enrichment and cross-message matching.']
       ]
     });
     Object.assign(narration[5], {
-      title: '我们怎么把解析质量拉起来', chapter: 'Improving parsing quality', time: '约 50 秒',
+      title: '我们怎么把解析质量拉起来', chapter: 'Rules in action', time: '约 45 秒',
       source: '分享者提供的解析 Agent Prompt、business glossary 背景；当前人工介入改动口径',
       url: null,
       zh: [
-        ['从误读讲起', '我们拿真实消息和 MD 核对时发现，模型常按普通词义理解企业内部说法。比如 Seller Centre 出现在文案里，不代表最终平台就叫 Seller Centre；KMS 是参考信息，不能因为有链接就多造一条提报记录；活动标题中的 Error Fix 也不等于这条消息在纠错。'],
-        ['讲三层改动', '因此我们给 Agent 搭载 business glossary，补足内部术语的业务语境；用 Campaign KB / MD_KB 匹配标准活动名和别名，并要求名称、类型、优先级来自同一条记录。Prompt 再规定先筛活动相关性，按 ID、链接、动作切分，平台优先看 URL 和 ID。KB 示例可以帮助识别，但不能把示例里的链接、截止时间复制给当前消息。'],
-        ['落到当前结果', '这些规则是在 P0 消息的业务复核中逐步定下来的，复杂文案也配合调用 GPT 5.5 处理。现在按人工介入改动情况衡量，解析准确率稳定在 96%。下一页讲消息本身没有写出的信息如何由 M2 补齐。']
+        ['看具体误读', 'Seller Centre 在文案里不是最终平台，7.18 的 URL 和 ID 指向 CMT。KMS 或 Tracker 可以作为参考链接保留，却不应单独生成提报记录。'],
+        ['看时间', '同一消息里的时间要绑定自己的动作；EOD 归一化，活动期不能拿来充当提报截止。规则的价值是让每个输出字段都有可追溯的依据。'],
+        ['落到当前结果', '这些约束配合 P0 消息核对、glossary 和 KB 迭代。现在按人工介入改动情况衡量，解析准确率稳定在 96%。接下来 M2 补消息本身没写出的信息。']
       ],
       en: [
-        ['Start with the misread terms.', 'When we reviewed real messages with MDs, the model often interpreted internal terms literally. Seller Centre in a message is not a final platform value. A KMS link is reference material, not another nomination entry. Error Fix in a campaign title does not automatically mean the message corrects an earlier one.'],
-        ['Explain the three changes.', 'We equipped the agent with a business glossary for internal terminology. Campaign KB / MD_KB maps names and aliases to a standard campaign, with name, type, and priority taken from the same matched record. The prompt first gates relevance, then splits by IDs, links, and actions, with URLs and IDs taking priority for platform evidence. KB examples help recognition but cannot supply a link or deadline missing from the current message.'],
-        ['Land on the current result.', 'We developed these rules through business review of P0 messages and also used GPT 5.5 for complex notices. Accuracy under the current manual-intervention and edit measure is stable at 96%. Next, M2 fills gaps the message itself did not contain.']
+        ['Concrete misreads.', 'Seller Centre in the text is not the final platform; the 7.18 URL and ID point to CMT. KMS and trackers can remain as labeled references, but should not generate nomination rows.'],
+        ['Dates and evidence.', 'Each time belongs to its action. End-of-day is normalized, while a campaign period is not a nomination deadline. Every output field needs traceable evidence.'],
+        ['Current result.', 'We developed these constraints with P0 review, glossary, and KB iterations. Accuracy under the manual-intervention and edit measure is stable at 96%. M2 then fills facts absent from the message.']
       ]
     });
     narration[6].zh[3][1] = '当时 thread 回复中的补充信息还依赖上游提供 main_message_id，才能把同一讨论串的上下文聚起来。这里说的是那一轮遇到的边界。';
